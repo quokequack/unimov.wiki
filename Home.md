@@ -2,8 +2,8 @@
 # Projeto Integrador - EduBus 🚌 
 O eduBus é um projeto destinado ao componente curricular de Projeto Integrador do curso de Bacharelado em Sistemas de Informação ofertado pelo Instituto Federal de Alagoas. Somos uma equipe pequena, e após deliberarmos, decidimos destinar nossa solução para o corpo discente não apenas do IFAL, mas de instituições educacionais da capital como um todo, no que tange aos residentes em cidades interioranas do estado.
 
-[Equipe](url) <br/>
-[Escopo do projeto](url)
+[Equipe](https://github.com/quokequack/eduBus/wiki/Equipe) <br/>
+[Escopo do projeto](https://github.com/quokequack/eduBus/wiki/Escopo-do-projeto))
 
 
 
