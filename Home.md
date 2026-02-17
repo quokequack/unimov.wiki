@@ -16,7 +16,7 @@ Não há registro de quantos ônibus estão operando, quantas vagas restam em ca
 O eduBus visará reduzir barreiras logísticas para estudantes das cidades do interior, além de estimular a colaboração comunitária, usando dados compartilhados pelos próprios usuários para benefício coletivo. Com as informações disponíveis a qualquer estudante, a previsibilidade e a otimização dos recursos da prefeitura aumentam, o que pode reduzir até mesmo taxas de egressão escolar.
 
 ## Critérios utilizados para a escolha do projeto final
-Escolhemos essa solução porque ela oferece praticidade na produção e resolve uma dor antiga e persistente dos estudantes, embora pouco discutida fora da esfera comunitária. Além disso, possui potencial de crescimento exponencial e envolve o uso de tecnologias que, tanto é de fácil acesso para os usuários, como oferece implementação simples para os desenvolvedores. Outras soluções ponderadas pela equipe estão disponíveis em: [Outras soluções (e porquê não as escolhemos)](url)
+Escolhemos essa solução porque ela oferece praticidade na produção e resolve uma dor antiga e persistente dos estudantes, embora pouco discutida fora da esfera comunitária. Além disso, possui potencial de crescimento exponencial e envolve o uso de tecnologias que, tanto é de fácil acesso para os usuários, como oferece implementação simples para os desenvolvedores. Outras soluções ponderadas pela equipe estão disponíveis em: [Outras soluções (e porquê não as escolhemos)](https://github.com/quokequack/eduBus/wiki/Outras-soluções-(e-porquê-não-as-escolhemos))
 
 
 
