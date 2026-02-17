@@ -1,0 +1,6 @@
+
+## Rastreamento por GPS
+Foi a primeira coisa em que pensamos. Criar um sistema oficial de rastreamento por GPS instalado em cada ônibus, integrando sensores e telemetria diretamente com uma central de monitoramento (similar ao Cittamobi). Assim, os estudantes poderiam acompanhar em tempo real a posição dos veículos sem depender de relatos manuais. No entanto, esse modelo exigiria um investimento muito alto das prefeituras ou empresas de transporte. Do ponto de vista técnico, também seria um custo muito alto de dinheiro - manutenção no hardware e processamento geoespacial - e de tempo. 
+
+## Reserva de vagas / compra online
+Outra opção seria desenvolver um aplicativo exclusivamente voltado à reserva de vagas e compra de passagens online, centralizando o controle de assentos e pagamentos antecipados. Em teoria, isso resolveria parte do nosso problema da disponibilidade, já que permitiria que os estudantes soubessem de antemão se haveria ônibus no dia seguinte. Na prática, porém, boa parte dos transportes estudantis intermunicipais não opera de forma formalizada, e o público-alvo muitas vezes não dispõe de sistemas de pagamento digital ou acesso contínuo à internet. Essa realidade compromete a adesão e o funcionamento de uma solução puramente transacional.
