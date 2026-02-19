@@ -1,4 +1,4 @@
-### Equipe responsável por desenvolver o eduBus
+## Equipe responsável por desenvolver o eduBus
 
 <div align='center'>
 
