@@ -20,6 +20,24 @@ Desenvolvedor Front-end e Tester<br/>
 ## Renilson José</br>
 <img width="100" height="125" alt="image" align-image="center" src="https://github.com/user-attachments/assets/8d8c18d5-99d0-40e9-a710-30162b4baaa6" /><br/>
 Designer e desenvolvedor Front-end
+
+## Andrezza Abreu </br>
+<img width="100" height="125" alt="image" src="https://github.com/user-attachments/assets/5f1c1b08-3e17-4747-98e3-971e2a360e70" />
+<br/>
+
+Desenvolvedora Front-end
+<br/>
+
+## Eduardo Calado </br>
+<img width="100" height="125" alt="image" src="https://github.com/user-attachments/assets/6ebffd34-8859-438c-b8e7-cf2dbd1c249f" />
+<br/>
+Tester
+<br/>
+
 </div>
+
+<br/>
+<br/>
+
 
 _Obs: Todos os membros da equipe se encontram atualmente matriculados no componente curricular PINT1123 - PROJETO INTEGRADOR (EAD) (2026 .1 - 01)_
