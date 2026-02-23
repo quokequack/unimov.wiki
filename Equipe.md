@@ -1,4 +1,3 @@
-## Equipe responsável por desenvolver o unimov
 
 <div align='center'>
 
