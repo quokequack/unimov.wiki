@@ -3,7 +3,7 @@
 
 ## Maria Luísa Alaquoke<br/>
 <img width="100" height="125" alt="image" src="https://github.com/user-attachments/assets/1f8309aa-fd5f-42ec-80ea-d4cbe2360561" /><br/>
-Gestão do Projeto, Gerente de Qualidade e Desenvolvedora Back-end<br/>
+Gerente de Projeto e Desenvolvedora Back-end<br/>
 
 
 ## Igor Rocha Pereira<br/>
@@ -13,7 +13,7 @@ Líder técnico e Desenvolvedor Back-end<br/>
 
 ## Isaque Braga<br/>
 <img width="100" height="125" alt="image" src="https://github.com/user-attachments/assets/37ddc764-3b3c-46f3-98ca-1ef821f9b705" /><br/>
-Desenvolvedor Front-end e Tester<br/>
+Desenvolvedor Front-end e Tester <br/>
 
 
 ## Renilson José</br>
@@ -24,13 +24,13 @@ Designer e desenvolvedor Front-end
 <img width="100" height="125" alt="image" src="https://github.com/user-attachments/assets/5f1c1b08-3e17-4747-98e3-971e2a360e70" />
 <br/>
 
-Desenvolvedora Front-end
+Desenvolvedora Front-end e Designer
 <br/>
 
 ## Eduardo Calado </br>
 <img width="100" height="125" alt="image" src="https://github.com/user-attachments/assets/6ebffd34-8859-438c-b8e7-cf2dbd1c249f" />
 <br/>
-Tester
+Tester e Desenvolvedor Back-end
 <br/>
 
 </div>
